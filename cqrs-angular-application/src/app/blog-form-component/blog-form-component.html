@@ -1,0 +1,43 @@
+<h1 mat-dialog-title>{{ data.isEdit ? 'Edytuj blog' : 'Dodaj nowy blog' }}</h1>
+<div mat-dialog-content>
+  <form [formGroup]="blogForm">
+    <mat-form-field appearance="fill" class="full-width">
+      <mat-label>Nazwa bloga</mat-label>
+      <input matInput formControlName="blogName">
+      <mat-error *ngIf="blogForm.get('blogName')?.hasError('required')">
+        Nazwa jest wymagana
+      </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill" class="full-width">
+      <mat-label>Opis</mat-label>
+      <textarea matInput formControlName="description" rows="3"></textarea>
+      <mat-error *ngIf="blogForm.get('description')?.hasError('required')">
+        Opis jest wymagany
+      </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill" class="full-width">
+      <mat-label>Autor</mat-label>
+      <input matInput formControlName="author">
+      <mat-error *ngIf="blogForm.get('author')?.hasError('required')">
+        Autor jest wymagany
+      </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill" class="full-width">
+      <mat-label>Adres URL obrazu</mat-label>
+      <input matInput formControlName="imgurl">
+      <mat-error *ngIf="blogForm.get('imgurl')?.hasError('required')">
+        Adres URL obrazu jest wymagany
+      </mat-error>
+      <mat-error *ngIf="blogForm.get('imgurl')?.hasError('pattern')">
+        Proszę wprowadzić poprawny adres URL.
+      </mat-error>
+    </mat-form-field>
+  </form>
+</div>
+<div mat-dialog-actions>
+  <button mat-button (click)="onNoClick()">Anuluj</button>
+  <button mat-raised-button color="primary" (click)="onSubmit()" [disabled]="!blogForm.valid">Zapisz</button>
+</div>

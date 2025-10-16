@@ -1,0 +1,540 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57072309-C432-4FF5-A18D-4939ECED5494}|CQRS_TEMP.INFRASTRUCTURE\\CQRS_TEMP.INFRASTRUCTURE.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.infrastructure\\repository\\blogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57072309-C432-4FF5-A18D-4939ECED5494}|CQRS_TEMP.INFRASTRUCTURE\\CQRS_TEMP.INFRASTRUCTURE.csproj|solutionrelative:cqrs_temp.infrastructure\\repository\\blogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\blogs\\commands\\createblog\\createbloghandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\blogs\\commands\\createblog\\createbloghandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B9DA89-5D5C-4914-B298-25FAAEB5CEEA}|CQRS_TEMP\\CQRS_TEMP.API.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B9DA89-5D5C-4914-B298-25FAAEB5CEEA}|CQRS_TEMP\\CQRS_TEMP.API.csproj|solutionrelative:cqrs_temp\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\blogs\\commands\\updateblog\\updatecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\blogs\\commands\\updateblog\\updatecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B9DA89-5D5C-4914-B298-25FAAEB5CEEA}|CQRS_TEMP\\CQRS_TEMP.API.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B9DA89-5D5C-4914-B298-25FAAEB5CEEA}|CQRS_TEMP\\CQRS_TEMP.API.csproj|solutionrelative:cqrs_temp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B9DA89-5D5C-4914-B298-25FAAEB5CEEA}|CQRS_TEMP\\CQRS_TEMP.API.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{88B9DA89-5D5C-4914-B298-25FAAEB5CEEA}|CQRS_TEMP\\CQRS_TEMP.API.csproj|solutionrelative:cqrs_temp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\blogs\\queries\\getblogs\\blogvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\blogs\\queries\\getblogs\\blogvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\blogs\\queries\\getblogs\\getblogquerryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\blogs\\queries\\getblogs\\getblogquerryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\common\\mappings\\blogprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\common\\mappings\\blogprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57072309-C432-4FF5-A18D-4939ECED5494}|CQRS_TEMP.INFRASTRUCTURE\\CQRS_TEMP.INFRASTRUCTURE.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.infrastructure\\cqrs_temp.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{57072309-C432-4FF5-A18D-4939ECED5494}|CQRS_TEMP.INFRASTRUCTURE\\CQRS_TEMP.INFRASTRUCTURE.csproj|solutionrelative:cqrs_temp.infrastructure\\cqrs_temp.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57072309-C432-4FF5-A18D-4939ECED5494}|CQRS_TEMP.INFRASTRUCTURE\\CQRS_TEMP.INFRASTRUCTURE.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.infrastructure\\data\\blogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57072309-C432-4FF5-A18D-4939ECED5494}|CQRS_TEMP.INFRASTRUCTURE\\CQRS_TEMP.INFRASTRUCTURE.csproj|solutionrelative:cqrs_temp.infrastructure\\data\\blogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57072309-C432-4FF5-A18D-4939ECED5494}|CQRS_TEMP.INFRASTRUCTURE\\CQRS_TEMP.INFRASTRUCTURE.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.infrastructure\\configureservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57072309-C432-4FF5-A18D-4939ECED5494}|CQRS_TEMP.INFRASTRUCTURE\\CQRS_TEMP.INFRASTRUCTURE.csproj|solutionrelative:cqrs_temp.infrastructure\\configureservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\blogs\\queries\\getblogbyid\\getblogbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\blogs\\queries\\getblogbyid\\getblogbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\configureservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\configureservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\blogs\\queries\\getblogbyname\\getblogbynamequerry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\blogs\\queries\\getblogbyname\\getblogbynamequerry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\blogs\\queries\\getblogbyname\\getblogbynamequerryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\blogs\\queries\\getblogbyname\\getblogbynamequerryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\blogs\\queries\\getblogbyid\\getblogbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\blogs\\queries\\getblogbyid\\getblogbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\blogs\\queries\\getblogs\\getblogquerry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\blogs\\queries\\getblogs\\getblogquerry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4676C005-F4C0-4092-9686-42855F27D521}|CQRS_TEMP.DOMAIN\\CQRS_TEMP.DOMAIN.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.domain\\repository\\iblogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4676C005-F4C0-4092-9686-42855F27D521}|CQRS_TEMP.DOMAIN\\CQRS_TEMP.DOMAIN.csproj|solutionrelative:cqrs_temp.domain\\repository\\iblogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\common\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\common\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\blogs\\commands\\deleteblog\\deletebloghandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\blogs\\commands\\deleteblog\\deletebloghandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\blogs\\commands\\deleteblog\\deleteblogcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\blogs\\commands\\deleteblog\\deleteblogcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\blogs\\commands\\updateblog\\updateblogcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\blogs\\commands\\updateblog\\updateblogcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\blogs\\commands\\createblog\\createblogcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\blogs\\commands\\createblog\\createblogcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4676C005-F4C0-4092-9686-42855F27D521}|CQRS_TEMP.DOMAIN\\CQRS_TEMP.DOMAIN.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.domain\\entity\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4676C005-F4C0-4092-9686-42855F27D521}|CQRS_TEMP.DOMAIN\\CQRS_TEMP.DOMAIN.csproj|solutionrelative:cqrs_temp.domain\\entity\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\common\\mappings\\imapfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\common\\mappings\\imapfrom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B9DA89-5D5C-4914-B298-25FAAEB5CEEA}|CQRS_TEMP\\CQRS_TEMP.API.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp\\controllers\\apibasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B9DA89-5D5C-4914-B298-25FAAEB5CEEA}|CQRS_TEMP\\CQRS_TEMP.API.csproj|solutionrelative:cqrs_temp\\controllers\\apibasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\alwo2\\source\\repos\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\Migrations\\20250917155225_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B9DA89-5D5C-4914-B298-25FAAEB5CEEA}|CQRS_TEMP\\CQRS_TEMP.API.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp\\cqrs_temp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{88B9DA89-5D5C-4914-B298-25FAAEB5CEEA}|CQRS_TEMP\\CQRS_TEMP.API.csproj|solutionrelative:cqrs_temp\\cqrs_temp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4676C005-F4C0-4092-9686-42855F27D521}|CQRS_TEMP.DOMAIN\\CQRS_TEMP.DOMAIN.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.domain\\cqrs_temp.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4676C005-F4C0-4092-9686-42855F27D521}|CQRS_TEMP.DOMAIN\\CQRS_TEMP.DOMAIN.csproj|solutionrelative:cqrs_temp.domain\\cqrs_temp.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.application\\cqrs_temp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7F874217-CED9-4EC1-AE47-EC12C89AF808}|CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj|solutionrelative:cqrs_temp.application\\cqrs_temp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57072309-C432-4FF5-A18D-4939ECED5494}|CQRS_TEMP.INFRASTRUCTURE\\CQRS_TEMP.INFRASTRUCTURE.csproj|c:\\users\\alwo2\\desktop\\cqrsyu\\cqrs\\cqrs_temp\\cqrs_temp.infrastructure\\migrations\\20250930102729_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57072309-C432-4FF5-A18D-4939ECED5494}|CQRS_TEMP.INFRASTRUCTURE\\CQRS_TEMP.INFRASTRUCTURE.csproj|solutionrelative:cqrs_temp.infrastructure\\migrations\\20250930102729_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BlogProfile.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Common\\Mappings\\BlogProfile.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Common\\Mappings\\BlogProfile.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Common\\Mappings\\BlogProfile.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Common\\Mappings\\BlogProfile.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwBMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T08:23:16.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateBlogHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Commands\\CreateBlog\\CreateBlogHandler.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Blogs\\Commands\\CreateBlog\\CreateBlogHandler.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Commands\\CreateBlog\\CreateBlogHandler.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Blogs\\Commands\\CreateBlog\\CreateBlogHandler.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIA6wBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:05:50.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BlogVm.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogs\\BlogVm.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogs\\BlogVm.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogs\\BlogVm.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogs\\BlogVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T10:56:23.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ConfigureServices.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\ConfigureServices.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\ConfigureServices.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\ConfigureServices.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\ConfigureServices.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAMwBEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T13:58:17.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BlogDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\Data\\BlogDbContext.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.INFRASTRUCTURE\\Data\\BlogDbContext.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\Data\\BlogDbContext.cs",
+              "RelativeToolTip": "CQRS_TEMP.INFRASTRUCTURE\\Data\\BlogDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAMwA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:47:56.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlogController.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP\\Controllers\\BlogController.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP\\Controllers\\BlogController.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP\\Controllers\\BlogController.cs",
+              "RelativeToolTip": "CQRS_TEMP\\Controllers\\BlogController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAWwBQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T14:15:06.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP\\Program.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP\\Program.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP\\Program.cs",
+              "RelativeToolTip": "CQRS_TEMP\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwCwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T12:19:57.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BlogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\Repository\\BlogRepository.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.INFRASTRUCTURE\\Repository\\BlogRepository.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\Repository\\BlogRepository.cs",
+              "RelativeToolTip": "CQRS_TEMP.INFRASTRUCTURE\\Repository\\BlogRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAArwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T12:58:03.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20250930102729_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\Migrations\\20250930102729_InitialCreate.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.INFRASTRUCTURE\\Migrations\\20250930102729_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\Migrations\\20250930102729_InitialCreate.cs",
+              "RelativeToolTip": "CQRS_TEMP.INFRASTRUCTURE\\Migrations\\20250930102729_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T10:27:29.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdateCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Commands\\UpdateBlog\\UpdateCommandHandler.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Blogs\\Commands\\UpdateBlog\\UpdateCommandHandler.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Commands\\UpdateBlog\\UpdateCommandHandler.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Blogs\\Commands\\UpdateBlog\\UpdateCommandHandler.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:33:10.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP\\appsettings.json",
+              "RelativeDocumentMoniker": "CQRS_TEMP\\appsettings.json",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP\\appsettings.json",
+              "RelativeToolTip": "CQRS_TEMP\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-17T14:20:30.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetBlogQuerryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogs\\GetBlogQuerryHandler.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogs\\GetBlogQuerryHandler.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogs\\GetBlogQuerryHandler.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogs\\GetBlogQuerryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T10:59:38.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConfigureServices.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\ConfigureServices.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.INFRASTRUCTURE\\ConfigureServices.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\ConfigureServices.cs",
+              "RelativeToolTip": "CQRS_TEMP.INFRASTRUCTURE\\ConfigureServices.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAMwBYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T07:33:17.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CQRS_TEMP.INFRASTRUCTURE.csproj",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\CQRS_TEMP.INFRASTRUCTURE.csproj",
+              "RelativeDocumentMoniker": "CQRS_TEMP.INFRASTRUCTURE\\CQRS_TEMP.INFRASTRUCTURE.csproj",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\CQRS_TEMP.INFRASTRUCTURE.csproj",
+              "RelativeToolTip": "CQRS_TEMP.INFRASTRUCTURE\\CQRS_TEMP.INFRASTRUCTURE.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-30T10:22:56.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetBlogByIDQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByID\\GetBlogByIDQueryHandler.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByID\\GetBlogByIDQueryHandler.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByID\\GetBlogByIDQueryHandler.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByID\\GetBlogByIDQueryHandler.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAMwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T12:32:15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GetBlogByNameQuerry.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByName\\GetBlogByNameQuerry.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByName\\GetBlogByNameQuerry.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByName\\GetBlogByNameQuerry.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByName\\GetBlogByNameQuerry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:59:57.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IBlogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.DOMAIN\\Repository\\IBlogRepository.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.DOMAIN\\Repository\\IBlogRepository.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.DOMAIN\\Repository\\IBlogRepository.cs",
+              "RelativeToolTip": "CQRS_TEMP.DOMAIN\\Repository\\IBlogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T10:47:44.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetBlogByNameQuerryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByName\\GetBlogByNameQuerryHandler.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByName\\GetBlogByNameQuerryHandler.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByName\\GetBlogByNameQuerryHandler.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByName\\GetBlogByNameQuerryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T12:01:15.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetBlogByIDQuery.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByID\\GetBlogByIDQuery.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByID\\GetBlogByIDQuery.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByID\\GetBlogByIDQuery.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogByID\\GetBlogByIDQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T12:29:57.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GetBlogQuerry.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogs\\GetBlogQuerry.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogs\\GetBlogQuerry.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogs\\GetBlogQuerry.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Blogs\\Queries\\GetBlogs\\GetBlogQuerry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T10:57:30.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateBlogCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Commands\\CreateBlog\\CreateBlogCommand.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Blogs\\Commands\\CreateBlog\\CreateBlogCommand.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Commands\\CreateBlog\\CreateBlogCommand.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Blogs\\Commands\\CreateBlog\\CreateBlogCommand.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:02:34.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DeleteBlogCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Commands\\DeleteBlog\\DeleteBlogCommand.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Blogs\\Commands\\DeleteBlog\\DeleteBlogCommand.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Commands\\DeleteBlog\\DeleteBlogCommand.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Blogs\\Commands\\DeleteBlog\\DeleteBlogCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:47:55.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DeleteBlogHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Commands\\DeleteBlog\\DeleteBlogHandler.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Blogs\\Commands\\DeleteBlog\\DeleteBlogHandler.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Commands\\DeleteBlog\\DeleteBlogHandler.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Blogs\\Commands\\DeleteBlog\\DeleteBlogHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:50:59.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Common\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Common\\Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Common\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Common\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T11:47:20.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Blog.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.DOMAIN\\Entity\\Blog.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.DOMAIN\\Entity\\Blog.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.DOMAIN\\Entity\\Blog.cs",
+              "RelativeToolTip": "CQRS_TEMP.DOMAIN\\Entity\\Blog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T10:43:51.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UpdateBlogCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Commands\\UpdateBlog\\UpdateBlogCommand.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Blogs\\Commands\\UpdateBlog\\UpdateBlogCommand.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Blogs\\Commands\\UpdateBlog\\UpdateBlogCommand.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Blogs\\Commands\\UpdateBlog\\UpdateBlogCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:32:05.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IMapFrom.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Common\\Mappings\\IMapFrom.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\Common\\Mappings\\IMapFrom.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\Common\\Mappings\\IMapFrom.cs",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\Common\\Mappings\\IMapFrom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T11:29:02.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ApiBaseController.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP\\Controllers\\ApiBaseController.cs",
+              "RelativeDocumentMoniker": "CQRS_TEMP\\Controllers\\ApiBaseController.cs",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP\\Controllers\\ApiBaseController.cs",
+              "RelativeToolTip": "CQRS_TEMP\\Controllers\\ApiBaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T14:01:36.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CQRS_TEMP.DOMAIN.csproj",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.DOMAIN\\CQRS_TEMP.DOMAIN.csproj",
+              "RelativeDocumentMoniker": "CQRS_TEMP.DOMAIN\\CQRS_TEMP.DOMAIN.csproj",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.DOMAIN\\CQRS_TEMP.DOMAIN.csproj",
+              "RelativeToolTip": "CQRS_TEMP.DOMAIN\\CQRS_TEMP.DOMAIN.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-17T15:34:30.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20250917155225_first.cs",
+              "DocumentMoniker": "C:\\Users\\alwo2\\source\\repos\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\Migrations\\20250917155225_first.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\Migrations\\20250917155225_first.cs",
+              "ToolTip": "C:\\Users\\alwo2\\source\\repos\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\Migrations\\20250917155225_first.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\CQRS_TEMP\\CQRS_TEMP.INFRASTRUCTURE\\Migrations\\20250917155225_first.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T15:52:25.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CQRS_TEMP.API.csproj",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP\\CQRS_TEMP.API.csproj",
+              "RelativeDocumentMoniker": "CQRS_TEMP\\CQRS_TEMP.API.csproj",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP\\CQRS_TEMP.API.csproj",
+              "RelativeToolTip": "CQRS_TEMP\\CQRS_TEMP.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-16T12:23:27.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CQRS_TEMP.APPLICATION.csproj",
+              "DocumentMoniker": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj",
+              "RelativeDocumentMoniker": "CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj",
+              "ToolTip": "C:\\Users\\alwo2\\Desktop\\cqrsyu\\Cqrs\\CQRS_TEMP\\CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj",
+              "RelativeToolTip": "CQRS_TEMP.APPLICATION\\CQRS_TEMP.APPLICATION.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAACBjwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-15T13:02:01.871Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

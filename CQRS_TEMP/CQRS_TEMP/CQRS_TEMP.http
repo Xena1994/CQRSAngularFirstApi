@@ -1,0 +1,6 @@
+@CQRS_TEMP_HostAddress = http://localhost:5234
+
+GET {{CQRS_TEMP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,97 @@
+[
+  {
+    "ContainingType": "CQRS_TEMP.API.Controllers.BlogController",
+    "Method": "CreateBlog",
+    "RelativePath": "api/Blog/addNew",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "CQRS_TEMP.APPLICATION.Blogs.Commands.CreateBlog.CreateBlogCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CQRS_TEMP.API.Controllers.BlogController",
+    "Method": "GetAllAsync",
+    "RelativePath": "api/Blog/all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CQRS_TEMP.API.Controllers.BlogController",
+    "Method": "GetByIdAsync",
+    "RelativePath": "api/Blog/byID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CQRS_TEMP.API.Controllers.BlogController",
+    "Method": "GetByNameAsync",
+    "RelativePath": "api/Blog/byName",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "BlogName",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CQRS_TEMP.API.Controllers.BlogController",
+    "Method": "DeleteBlog",
+    "RelativePath": "api/Blog/Delete",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CQRS_TEMP.API.Controllers.BlogController",
+    "Method": "UpdateBlog",
+    "RelativePath": "api/Blog/Update",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "command",
+        "Type": "CQRS_TEMP.APPLICATION.Blogs.Commands.UpdateBlog.UpdateBlogCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

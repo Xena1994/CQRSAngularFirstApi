@@ -1,0 +1,6 @@
+C:\Users\LENOVO\Desktop\Cqrs\cqrs-angular-application\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\LENOVO\Desktop\Cqrs\cqrs-angular-application\obj\Debug\net7.0\cqrs-angular-application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Desktop\Cqrs\cqrs-angular-application\obj\Debug\net7.0\cqrs-angular-application.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Desktop\Cqrs\cqrs-angular-application\obj\Debug\net7.0\cqrs-angular-application.AssemblyInfo.cs
+C:\Users\LENOVO\Desktop\Cqrs\cqrs-angular-application\obj\Debug\net7.0\cqrs-angular-application.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\Cqrs\cqrs-angular-application\obj\Debug\net7.0\cqrs-angular-application.MvcApplicationPartsAssemblyInfo.cache
